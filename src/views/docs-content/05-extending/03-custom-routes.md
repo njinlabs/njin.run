@@ -53,11 +53,19 @@ A route is open to everyone unless you protect it. njin's authentication is avai
 | `{ auth: { can: ["post", "update"] } }` | As `auth: true`, and the user must also be allowed that action on that resource |
 
 ```ts
+import { route } from "@njinlabs/njin";
+import { authPlugin } from "@njinlabs/njin/auth";
+
 export default route({ prefix: "/reports" })
+  .use(authPlugin)
   .get("/summary", ({ principal }) => ({ user: principal.user.id }), {
     auth: { can: ["post", "read"] },
   });
 ```
+
+`.use(authPlugin)` makes TypeScript know about the `auth` option and types `principal` in the handler. The route is protected at runtime without it, but TypeScript rejects `auth` and `principal` is untyped, so add it to every route file that uses `auth`. `authPlugin` is available from njin 1.1.0.
+
+To let only scripts and agents in, and not a browser sign-in, use `{ auth: { mcp: true } }`. A [personal token](/docs/access-control/tokens-and-scopes) sent as `Authorization: Bearer <token>` passes it.
 
 Without a valid credential the route answers `401`, and without the permission it answers `403`. In a protected route's handler, `principal` holds the caller: `principal.user`, the kind of token, and the token itself.
 

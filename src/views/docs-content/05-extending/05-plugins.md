@@ -197,9 +197,10 @@ A route file default-exports a `route()`. Everything about [custom routes](/docs
 ```ts
 // src/plugins/editorial/routes/export.ts
 import { route } from "@njinlabs/njin";
+import { authPlugin } from "@njinlabs/njin/auth";
 import editorialNote from "../models/editorial_note";
 
-export default route({ prefix: "/editorial" }).get(
+export default route({ prefix: "/editorial" }).use(authPlugin).get(
   "/export",
   async ({ set }) => {
     const { data } = await editorialNote.read({ limit: 100, select: ["title", "slug"] });

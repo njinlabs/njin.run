@@ -36,9 +36,10 @@ Use the `auth` option on a route. It answers `401` for no credential and `403` f
 
 ```ts
 import { route } from "@njinlabs/njin";
+import { authPlugin } from "@njinlabs/njin/auth";
 import post from "../models/post";
 
-export default route({ prefix: "/reports" }).get(
+export default route({ prefix: "/reports" }).use(authPlugin).get(
   "/drafts",
   async () => {
     const result = await post.read({ filters: { status: "draft" } });
