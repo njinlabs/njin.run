@@ -81,7 +81,7 @@ Creates records in the project's own database. Each row is checked by the model'
 bunx njin browse / /about --shot shots
 ```
 
-Opens the running site (start it with `bun run dev`, or pass `--url`) in a headless Chrome, Chromium or Edge that is already on the machine, at 390 and 1280 pixels wide (`--width 390,768,1280`). It reports script errors, console errors, failed requests, a page that scrolls sideways, images that did not load and Alpine that did not start, and warns about an empty title, a missing `h1`, `lang` or viewport tag and images without `alt`. `--shot <folder>` saves a screenshot of each page. Set `NJIN_BROWSER` to the executable if njin does not find your browser.
+Opens the running site (start it with `bun run dev`, or pass `--url`) in a headless Chrome, Chromium, Edge or Brave that is already on the machine, at 390 and 1280 pixels wide (`--width 390,768,1280`). It uses Bun's built-in `Bun.WebView`, which is experimental and needs a recent Bun: if `njin browse` says it is missing, run `bun upgrade`. It reports script errors, console errors, failed requests, a page that scrolls sideways, images that did not load and Alpine that did not start, and warns about an empty title, a missing `h1`, `lang` or viewport tag and images without `alt`. `--shot <folder>` saves a screenshot of each page. Set `NJIN_BROWSER` to the executable if njin does not find your browser.
 
 ### njin docs
 

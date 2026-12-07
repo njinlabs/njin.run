@@ -50,7 +50,7 @@ git config core.hooksPath .githooks
 
 ## Seeing the page in a browser
 
-`bunx njin browse /about` opens the running site (start it with `bun run dev`) in the Chrome, Chromium or Edge already on the machine, at a phone width and a desktop width, and reports what only a browser finds: script errors, failed requests, a layout that scrolls sideways, images that did not load, Alpine that did not start. It needs no extra install and works with any agent. `--shot <folder>` also saves a screenshot per page.
+`bunx njin browse /about` opens the running site (start it with `bun run dev`) in the Chrome, Chromium, Edge or Brave already on the machine, at a phone width and a desktop width, and reports what only a browser finds: script errors, failed requests, a layout that scrolls sideways, images that did not load, Alpine that did not start. It is built on Bun's own `Bun.WebView`, so there is nothing to install (on Windows the Edge that comes with the system is enough), and it works with any agent. `--shot <folder>` also saves a screenshot per page.
 
 It does not click through the page. When an agent has a browser tool of its own, such as the Claude in Chrome extension or a Playwright server, it can use that to open a menu, fill in a form and look at the result.
 
