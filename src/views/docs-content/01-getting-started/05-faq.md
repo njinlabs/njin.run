@@ -21,7 +21,7 @@ No. The admin panel is a convenient front for the REST API, but every model is a
 
 ### Can an AI agent build my site?
 
-Yes. Every project includes `CLAUDE.md` and `AGENTS.md`, which describe the framework so that a coding agent can add models and pages without reading the framework's source. See [Building with a coding agent](/docs/ai-agents/coding-agents).
+Yes. Every project includes `AGENTS.md` and a few skills, which describe the framework so that a coding agent can add models and pages without reading the framework's source, and commands it can use to check its own work. See [Building with a coding agent](/docs/ai-agents/coding-agents).
 
 ### Can an AI agent manage my content?
 

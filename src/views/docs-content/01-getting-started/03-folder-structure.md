@@ -27,7 +27,9 @@ my-web/
 │       └── app.css        Tailwind CSS
 ├── static/                Images and files served as they are
 ├── _admin/                The admin panel
-├── CLAUDE.md, AGENTS.md   Guides for AI coding agents
+├── AGENTS.md, CLAUDE.md   The guide for AI coding agents
+├── .agents/skills/        Skills for AI coding agents
+├── .githooks/             An optional git hook that runs the check
 ├── package.json
 ├── tsconfig.json
 └── vite.config.ts
