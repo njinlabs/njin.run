@@ -12,7 +12,10 @@ export default defineConfig({
       : [],
   },
   adapters: {
-    db: postgresAdapter({ url: process.env.DATABASE_URL! }),
+    db: postgresAdapter({
+      url: process.env.DATABASE_URL!,
+      max: Number(process.env.DB_POOL_MAX) || 5,
+    }),
     file: s3Adapter({
       bucket: process.env.S3_BUCKET!,
       region: process.env.S3_REGION,
