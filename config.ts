@@ -1,6 +1,7 @@
 import postgresAdapter from "@njinlabs/njin/adapters/postgres";
 import s3Adapter from "@njinlabs/njin/adapters/s3";
 import { defineConfig } from "@njinlabs/njin/config";
+import cloudflareGeo from "./src/adapters/cloudflare_geo";
 
 export default defineConfig({
   port: Number(process.env.PORT ?? 3000),
@@ -12,6 +13,7 @@ export default defineConfig({
       : [],
   },
   adapters: {
+    geo: cloudflareGeo,
     db: postgresAdapter({
       url: process.env.DATABASE_URL!,
       max: Number(process.env.DB_POOL_MAX) || 5,

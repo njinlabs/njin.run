@@ -11,7 +11,7 @@
         "@iconify-json/ph": "^1.2.2",
         "@iconify-json/simple-icons": "^1.2.101",
         "@iconify/utils": "^3.1.7",
-        "@njinlabs/njin": "^1.0.0",
+        "@njinlabs/njin": "^1.4.1",
         "@tailwindcss/vite": "^4.3.0",
         "alpinejs": "^3.15.12",
         "marked": "^18.1.3",
@@ -63,7 +63,7 @@
 
     "@modelcontextprotocol/sdk": ["@modelcontextprotocol/sdk@1.32.2", "", { "dependencies": { "@hono/node-server": "^1.19.9 || ^2.0.5", "ajv": "^8.17.1", "ajv-formats": "^3.0.1", "content-type": "^1.0.5", "cors": "^2.8.5", "cross-spawn": "^7.0.5", "eventsource": "^3.0.2", "eventsource-parser": "^3.0.0", "express": "^5.2.1", "express-rate-limit": "^8.2.1", "hono": "^4.11.4", "jose": "^6.1.3", "json-schema-typed": "^8.0.2", "pkce-challenge": "^5.0.0", "raw-body": "^3.0.0", "zod": "^3.25 || ^4.0", "zod-to-json-schema": "^3.25.1" }, "peerDependencies": { "@cfworker/json-schema": "^4.1.1" }, "optionalPeers": ["@cfworker/json-schema"] }, "sha512-SWsVtH/0vULSQStoZ6xxH2K09Li8fXYTMC64ZeogCdpZ3XSi1eCPOByV1OpuJxuI3OcmHhosDWYyii07tpPsLw=="],
 
-    "@njinlabs/njin": ["@njinlabs/njin@1.0.0", "", { "dependencies": { "@elysia/bearer": "^1.4.4", "@elysia/cors": "^1.4.2", "@modelcontextprotocol/sdk": "^1.32.0", "@paralleldrive/cuid2": "^3.3.0", "@surrealdb/node": "^3.0.3", "edge.js": "^6.5.1", "elysia": "^1.4.28", "geoip-lite": "^2.0.3", "moment": "^2.30.1", "pino": "^10.3.1", "pino-pretty": "^13.1.3", "surrealdb": "^2.0.3" }, "peerDependencies": { "@tailwindcss/vite": "^4.0.0", "alpinejs": "^3.0.0", "typescript": "^5", "vite": "^8.0.0", "zod": "^4.0.0" }, "bin": { "njin": "src/cli/index.ts" } }, "sha512-dYR3SrQEh1qK75HG+d10jgJaGfeI6vtygwHePJtZn0qja5tNS/4Zyepg70d5ZudJYMcR0ndGD8FRncrrTZZt7A=="],
+    "@njinlabs/njin": ["@njinlabs/njin@1.4.1", "", { "dependencies": { "@elysia/bearer": "^1.4.4", "@elysia/cors": "^1.4.2", "@modelcontextprotocol/sdk": "^1.32.0", "@paralleldrive/cuid2": "^3.3.0", "@surrealdb/node": "^3.0.3", "edge.js": "^6.5.1", "elysia": "^1.4.28", "geoip-lite": "^2.0.3", "moment": "^2.30.1", "pino": "^10.3.1", "pino-pretty": "^13.1.3", "surrealdb": "^2.0.3" }, "peerDependencies": { "@tailwindcss/vite": "^4.0.0", "alpinejs": "^3.0.0", "typescript": "^5", "vite": "^8.0.0", "zod": "^4.0.0" }, "bin": { "njin": "src/cli/index.ts" } }, "sha512-psSARUD8FGSOJs112gWhfoze3TrGSNPsJZjLXT96m6JswzmDiQ7qq5RyTvt4yKdyMU53sBDlvVdkNtudLSUANQ=="],
 
     "@noble/hashes": ["@noble/hashes@2.4.0", "", {}, "sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA=="],
 
